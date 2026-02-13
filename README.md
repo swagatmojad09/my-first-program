@@ -1,13 +1,18 @@
-# my-first-program
-#include <iostreamn>
+#include <iostream>
 using namespace std;
 
 int main() {
-    int num1, num2;
-    cout << "1': ";
+    int num1, num2, sum;
+    
+    cout << "enter first number: ";
     cin >> num1;
-    cout << "6: ";
+    
+    cout << "enter second number: ";
     cin >> num2;
-    cout << "result: " << (num1 + num2) << end1;
-    return0;
-    }
+    
+    sum=num1+num2;
+    
+    cout <<"the sum of" << num1 <<"and" << num <<"is" << sum << endl;
+
+    return 0;
+}
